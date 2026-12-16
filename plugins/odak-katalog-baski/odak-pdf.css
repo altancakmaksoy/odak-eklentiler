@@ -1,0 +1,5 @@
+.odak-btnlar{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.odak-btnlar .odak-yaz-btn{background:transparent!important;color:#060B29!important;border:1px solid #060B29!important}
+.odak-btnlar button:disabled{opacity:.6;cursor:wait}
+@media screen and (max-width:820px){.odak-btnlar{flex-direction:column}.odak-btnlar button{width:100%;padding:16px 22px!important;font-size:14px!important}}
+@media print{.odak-btnlar{display:none!important}}
